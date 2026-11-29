@@ -214,7 +214,7 @@ server.registerTool(
       "Search Naver blog posts for keywords, in Korean or any language, sorted by relevance or newest, with an optional period or date range. Returns one row per unique post with its URL, title, snippet, blog name, and publish date, plus a free summary row per keyword.",
     annotations: {
       title: "Search Naver blogs",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
