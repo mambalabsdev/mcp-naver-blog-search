@@ -1,0 +1,51 @@
+{
+  "name": "mamba-naver-blog-search",
+  "displayName": "Naver Blog Search",
+  "version": "1.0.4",
+  "description": "MCP server for Naver Blog Search: Naver blog posts for keywords, with date and sort filters.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/naver-blog-search",
+  "repository": "https://github.com/mambalabsdev/mcp-naver-blog-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "naver",
+    "naver-blog",
+    "korea",
+    "korean",
+    "blog-search",
+    "social-listening",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/naver-blog-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-naver-blog-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-naver-blog-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-naver-blog-search@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
