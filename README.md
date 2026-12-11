@@ -84,6 +84,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `date_from` | string | no | Optional. Only posts on or after this date, as 2026-01-31. |
 | `date_to` | string | no | Optional. Only posts on or before this date, as 2026-01-31. |
 | `max_posts_per_keyword` | number | no | Unique posts returned per keyword. Default 100, maximum 900, which is about as deep as Naver's results go. |
+| `brand_terms` | array of strings | no | Optional. Brand or product names to count in each post's title and snippet, up to 50, case ignored. Fills brand_mentions and brands_matched. No extra charge. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing

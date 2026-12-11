@@ -226,6 +226,7 @@ server.registerTool(
       date_from: z.string().optional().describe("Optional. Only posts on or after this date, as 2026-01-31."),
       date_to: z.string().optional().describe("Optional. Only posts on or before this date, as 2026-01-31."),
       max_posts_per_keyword: z.number().optional().describe("Unique posts returned per keyword. Default 100, maximum 900, which is about as deep as Naver's results go."),
+      brand_terms: z.array(z.string()).optional().describe("Optional. Brand or product names to count in each post's title and snippet, up to 50, case ignored. Fills brand_mentions and brands_matched. No extra charge."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },
