@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Naver Blog Search actor on Apify. Korean blog posts from Naver search, as rows.
 
+![Naver Blog Search output sample](docs/screenshots/naver-blog-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
